@@ -1,4 +1,18 @@
-# Logs
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.serverless/
+.fusebox/
+.dynamodb/
+
+# Debug logs
 logs
 *.log
 npm-debug.log*
@@ -7,20 +21,58 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
 
-# Editor directories and files
+# IDE files
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+.classpath
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
 
+# Environment files
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+!.env.example
+
+# Testing
+coverage/
+.nyc_output/
+
+# Documentation and temporary files
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.node_repl_history
+*.tsbuildinfo
+.yarn-integrity
+
+# TypeScript
+*.tsbuildinfo
+
+# Project specific scratch files
+server/curl_out.json
+server/scratch.js
+server/temp/
+client/temp/
